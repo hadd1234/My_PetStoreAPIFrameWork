@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="29" passed="28" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-23T17:36:55 IST" name="Suite" finished-at="2025-09-23T17:41:32 IST" duration-ms="277100">
+    <groups>
+    </groups>
+    <test started-at="2025-09-23T17:36:55 IST" name="Test" finished-at="2025-09-23T17:41:32 IST" duration-ms="277100">
+      <class name="api.test.StoreTest_DataDriven">
+        <test-method signature="createStore_DD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.StoreTest_DataDriven@710f4dc7]" started-at="2025-09-23T17:39:04 IST" name="createStore_DD" data-provider="StoreData" finished-at="2025-09-23T17:39:10 IST" duration-ms="6399" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[11]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[11]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[2025-07-21T02:28:25.368Z]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[placed]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createStore_DD -->
+        <test-method signature="createStore_DD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.StoreTest_DataDriven@710f4dc7]" started-at="2025-09-23T17:39:10 IST" name="createStore_DD" data-provider="StoreData" finished-at="2025-09-23T17:39:17 IST" duration-ms="6406" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[12]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[2025-07-20T02:28:25.368Z]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[placed]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createStore_DD -->
+        <test-method signature="createStore_DD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.StoreTest_DataDriven@710f4dc7]" started-at="2025-09-23T17:39:17 IST" name="createStore_DD" data-provider="StoreData" finished-at="2025-09-23T17:39:23 IST" duration-ms="6668" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[13]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[13]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[2025-07-22T02:28:25.368Z]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[placed]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createStore_DD -->
+        <test-method signature="deleteStore_DD(java.lang.String)[pri:2, instance:api.test.StoreTest_DataDriven@710f4dc7]" started-at="2025-09-23T17:39:24 IST" name="deleteStore_DD" data-provider="StoreID" finished-at="2025-09-23T17:39:54 IST" duration-ms="30742" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[11]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.awaitility.core.ConditionTimeoutException">
+            <message>
+              <![CDATA[Assertion condition 1 expectation failed.
+Expected status code <200> but was <404>.
+ within 30 seconds.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.awaitility.core.ConditionTimeoutException: Assertion condition 1 expectation failed.
+Expected status code <200> but was <404>.
+ within 30 seconds.
+at org.awaitility.core.ConditionAwaiter.await(ConditionAwaiter.java:167)
+at org.awaitility.core.AssertionCondition.await(AssertionCondition.java:119)
+at org.awaitility.core.AssertionCondition.await(AssertionCondition.java:31)
+at org.awaitility.core.ConditionFactory.until(ConditionFactory.java:985)
+at org.awaitility.core.ConditionFactory.untilAsserted(ConditionFactory.java:769)
+at api.test.StoreTest_DataDriven.deleteStore_DD(StoreTest_DataDriven.java:56)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.AssertionError: 1 expectation failed.
+Expected status code <200> but was <404>.
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+at api.test.StoreTest_DataDriven.lambda$1(StoreTest_DataDriven.java:58)
+at org.awaitility.core.AssertionCondition.lambda$new$0(AssertionCondition.java:53)
+at org.awaitility.core.ConditionAwaiter$ConditionPoller.call(ConditionAwaiter.java:248)
+at org.awaitility.core.ConditionAwaiter$ConditionPoller.call(ConditionAwaiter.java:235)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.awaitility.core.ConditionTimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteStore_DD -->
+        <test-method signature="deleteStore_DD(java.lang.String)[pri:2, instance:api.test.StoreTest_DataDriven@710f4dc7]" started-at="2025-09-23T17:39:54 IST" name="deleteStore_DD" data-provider="StoreID" finished-at="2025-09-23T17:40:20 IST" duration-ms="25635" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[12]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteStore_DD -->
+        <test-method signature="deleteStore_DD(java.lang.String)[pri:2, instance:api.test.StoreTest_DataDriven@710f4dc7]" started-at="2025-09-23T17:40:20 IST" name="deleteStore_DD" data-provider="StoreID" finished-at="2025-09-23T17:40:26 IST" duration-ms="6389" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[13]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteStore_DD -->
+      </class> <!-- api.test.StoreTest_DataDriven -->
+      <class name="api.test.UserTest_DataDriven">
+        <test-method signature="createUser_DD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.UserTest_DataDriven@3b69e7d1]" started-at="2025-09-23T17:36:58 IST" name="createUser_DD" data-provider="UsersData" finished-at="2025-09-23T17:37:07 IST" duration-ms="9311" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10101]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testuser1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[John]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Canedy]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[a.gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[test@1]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1234567897]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser_DD -->
+        <test-method signature="createUser_DD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.UserTest_DataDriven@3b69e7d1]" started-at="2025-09-23T17:37:07 IST" name="createUser_DD" data-provider="UsersData" finished-at="2025-09-23T17:37:14 IST" duration-ms="6471" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10202]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testuser2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Kim]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Kom]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[b@gamil.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[test@2]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1234567897]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser_DD -->
+        <test-method signature="createUser_DD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.UserTest_DataDriven@3b69e7d1]" started-at="2025-09-23T17:37:14 IST" name="createUser_DD" data-provider="UsersData" finished-at="2025-09-23T17:37:20 IST" duration-ms="6432" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10303]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[testuser3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Smith]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Steve]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[c@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[test@3]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1234567897]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUser_DD -->
+        <test-method signature="deleteUser_DD(java.lang.String)[pri:2, instance:api.test.UserTest_DataDriven@3b69e7d1]" started-at="2025-09-23T17:37:20 IST" name="deleteUser_DD" data-provider="UserNames" finished-at="2025-09-23T17:37:27 IST" duration-ms="6513" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser_DD -->
+        <test-method signature="deleteUser_DD(java.lang.String)[pri:2, instance:api.test.UserTest_DataDriven@3b69e7d1]" started-at="2025-09-23T17:37:27 IST" name="deleteUser_DD" data-provider="UserNames" finished-at="2025-09-23T17:37:33 IST" duration-ms="6386" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser_DD -->
+        <test-method signature="deleteUser_DD(java.lang.String)[pri:2, instance:api.test.UserTest_DataDriven@3b69e7d1]" started-at="2025-09-23T17:37:33 IST" name="deleteUser_DD" data-provider="UserNames" finished-at="2025-09-23T17:37:53 IST" duration-ms="19393" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUser_DD -->
+      </class> <!-- api.test.UserTest_DataDriven -->
+      <class name="api.test.PetTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:api.test.PetTest@b3ca52e]" started-at="2025-09-23T17:37:53 IST" name="setUp" finished-at="2025-09-23T17:37:53 IST" duration-ms="237" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreatePet()[pri:1, instance:api.test.PetTest@b3ca52e]" started-at="2025-09-23T17:37:53 IST" name="testCreatePet" finished-at="2025-09-23T17:37:59 IST" duration-ms="6360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreatePet -->
+        <test-method signature="testGetPet()[pri:2, instance:api.test.PetTest@b3ca52e]" started-at="2025-09-23T17:37:59 IST" name="testGetPet" finished-at="2025-09-23T17:38:06 IST" duration-ms="6445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPet -->
+        <test-method signature="testUpdatePet()[pri:3, instance:api.test.PetTest@b3ca52e]" started-at="2025-09-23T17:38:06 IST" name="testUpdatePet" finished-at="2025-09-23T17:38:12 IST" duration-ms="6494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdatePet -->
+        <test-method signature="testDeletePet()[pri:4, instance:api.test.PetTest@b3ca52e]" started-at="2025-09-23T17:38:12 IST" name="testDeletePet" finished-at="2025-09-23T17:38:19 IST" duration-ms="6421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeletePet -->
+      </class> <!-- api.test.PetTest -->
+      <class name="api.test.UserTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:api.test.UserTest@45c7e403]" started-at="2025-09-23T17:38:19 IST" name="setUp" finished-at="2025-09-23T17:38:19 IST" duration-ms="122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPostUser()[pri:1, instance:api.test.UserTest@45c7e403]" started-at="2025-09-23T17:38:19 IST" name="testPostUser" finished-at="2025-09-23T17:38:25 IST" duration-ms="6445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostUser -->
+        <test-method signature="testGetUser()[pri:2, instance:api.test.UserTest@45c7e403]" started-at="2025-09-23T17:38:25 IST" name="testGetUser" finished-at="2025-09-23T17:38:32 IST" duration-ms="6437" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUser -->
+        <test-method signature="testUpdateUser()[pri:3, instance:api.test.UserTest@45c7e403]" started-at="2025-09-23T17:38:32 IST" name="testUpdateUser" finished-at="2025-09-23T17:38:38 IST" duration-ms="6462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUser -->
+        <test-method signature="testDeleteUser()[pri:4, instance:api.test.UserTest@45c7e403]" started-at="2025-09-23T17:38:38 IST" name="testDeleteUser" finished-at="2025-09-23T17:38:45 IST" duration-ms="6489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+      </class> <!-- api.test.UserTest -->
+      <class name="api.test.PetTest_DataDriven">
+        <test-method signature="createPet_DD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.PetTest_DataDriven@1ff4931d]" started-at="2025-09-23T17:40:26 IST" name="createPet_DD" data-provider="PetData" finished-at="2025-09-23T17:40:33 IST" duration-ms="6425" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1011]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1011]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Labredor1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Scotch1]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[eee.eee@eee1]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[bbb.bb@fff1]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[tattto1]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Available]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createPet_DD -->
+        <test-method signature="createPet_DD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.PetTest_DataDriven@1ff4931d]" started-at="2025-09-23T17:40:33 IST" name="createPet_DD" data-provider="PetData" finished-at="2025-09-23T17:40:39 IST" duration-ms="6394" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1022]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1022]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Labredor2]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Scotch2]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[eee.eee@eee2]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[bbb.bb@fff2]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[tattto2]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Available]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createPet_DD -->
+        <test-method signature="createPet_DD(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.test.PetTest_DataDriven@1ff4931d]" started-at="2025-09-23T17:40:39 IST" name="createPet_DD" data-provider="PetData" finished-at="2025-09-23T17:40:46 IST" duration-ms="6394" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1033]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1033]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Labredor3]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Scotch3]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[eee.eee@eee3]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[bbb.bb@fff3]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[tattto3]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[Available]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createPet_DD -->
+        <test-method signature="deletePet_DD(java.lang.String)[pri:2, instance:api.test.PetTest_DataDriven@1ff4931d]" started-at="2025-09-23T17:40:46 IST" name="deletePet_DD" data-provider="PetID" finished-at="2025-09-23T17:41:07 IST" duration-ms="21123" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1011]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deletePet_DD -->
+        <test-method signature="deletePet_DD(java.lang.String)[pri:2, instance:api.test.PetTest_DataDriven@1ff4931d]" started-at="2025-09-23T17:41:07 IST" name="deletePet_DD" data-provider="PetID" finished-at="2025-09-23T17:41:26 IST" duration-ms="19171" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1022]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deletePet_DD -->
+        <test-method signature="deletePet_DD(java.lang.String)[pri:2, instance:api.test.PetTest_DataDriven@1ff4931d]" started-at="2025-09-23T17:41:26 IST" name="deletePet_DD" data-provider="PetID" finished-at="2025-09-23T17:41:32 IST" duration-ms="6366" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1033]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deletePet_DD -->
+      </class> <!-- api.test.PetTest_DataDriven -->
+      <class name="api.test.StoreTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:api.test.StoreTest@2925bf5b]" started-at="2025-09-23T17:38:45 IST" name="setUp" finished-at="2025-09-23T17:38:45 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateStore()[pri:1, instance:api.test.StoreTest@2925bf5b]" started-at="2025-09-23T17:38:45 IST" name="testCreateStore" finished-at="2025-09-23T17:38:51 IST" duration-ms="6359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateStore -->
+        <test-method signature="tetGetStore()[pri:2, instance:api.test.StoreTest@2925bf5b]" started-at="2025-09-23T17:38:51 IST" name="tetGetStore" finished-at="2025-09-23T17:38:57 IST" duration-ms="6432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tetGetStore -->
+        <test-method signature="tesDeleteStore()[pri:3, instance:api.test.StoreTest@2925bf5b]" started-at="2025-09-23T17:38:57 IST" name="tesDeleteStore" finished-at="2025-09-23T17:39:04 IST" duration-ms="6462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tesDeleteStore -->
+      </class> <!-- api.test.StoreTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
